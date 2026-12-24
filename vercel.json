@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/**/*.py": {
+      "maxDuration": 20,
+      "excludeFiles": "{python/tests/**,tests/**,rust/**,node_modules/**,.next/**,public/**}"
+    },
+    "app/api/scan/route.ts": {
+      "maxDuration": 25
+    }
+  }
+}

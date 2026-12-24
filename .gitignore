@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+out/
+build/
+next-env.d.ts
+
+# Rust build artifacts (compiled wasm in public/wasm is committed intentionally)
+rust/target/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Env / local
+.env
+.env*.local
+.vercel
+
+# Logs / OS
+npm-debug.log*
+.DS_Store
+*.tsbuildinfo

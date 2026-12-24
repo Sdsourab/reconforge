@@ -1,0 +1,17 @@
+[package]
+name = "reconforge_core"
+version = "1.0.0"
+edition = "2021"
+description = "ReconForge high-performance defensive reconnaissance parsing and fingerprinting core compiled to WebAssembly."
+license = "MIT"
+
+[lib]
+name = "reconforge_core"
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

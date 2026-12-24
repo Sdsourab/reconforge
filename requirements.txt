@@ -1,0 +1,2 @@
+# ReconForge Python 3.12 analyzer uses only Python standard library modules
+# for fast cold starts and reliable serverless deployment on Vercel.

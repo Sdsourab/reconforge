@@ -1,0 +1,9 @@
+[project]
+name = "reconforge-python-analyzer"
+version = "1.0.0"
+requires-python = ">=3.11"
+description = "Defensive security rules, transparent scoring, and report analysis for ReconForge."
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["python/tests"]
