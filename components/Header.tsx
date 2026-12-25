@@ -2,10 +2,11 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Shield, FileText, SearchCheck, LayoutDashboard } from "lucide-react";
+import { Shield, FileText, SearchCheck, LayoutDashboard, ShieldAlert } from "lucide-react";
 
 const NAV_ITEMS = [
-  { href: "/", label: "Overview", icon: LayoutDashboard },
+  { href: "/", label: "Scan", icon: LayoutDashboard },
+  { href: "/safeguard", label: "Guard", icon: ShieldAlert },
   { href: "/scan", label: "Findings", icon: SearchCheck },
   { href: "/report", label: "Report", icon: FileText },
 ];
@@ -18,7 +19,7 @@ export function Header() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3 py-2.5 sm:gap-3 sm:px-6 sm:py-3">
         <Link
           href="/"
-          className="flex min-w-0 shrink-0 items-center gap-2 text-[var(--text-primary)] hover:opacity-90 sm:gap-2.5"
+          className="flex min-w-0 shrink-0 items-center gap-1.5 text-[var(--text-primary)] hover:opacity-90 sm:gap-2.5"
         >
           <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-sky-400/30 bg-sky-500/10 text-sky-400 sm:h-8 sm:w-8">
             <Shield className="h-3.5 w-3.5 sm:h-4 sm:w-4" strokeWidth={2.2} />

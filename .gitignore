@@ -12,6 +12,15 @@ next-env.d.ts
 # Rust build artifacts (compiled wasm in public/wasm is committed intentionally)
 rust/target/
 
+# Android build artifacts & private signing keys (NEVER commit keystores!)
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/keystore.properties
+*.jks
+*.keystore
+
 # Python cache
 __pycache__/
 *.py[cod]

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReconForge Guard</string>
+    <string name="guard_action_label">Check with ReconForge</string>
+    <string name="share_action_label">Scan Link (ReconForge)</string>
+</resources>
