@@ -62,8 +62,16 @@ function singlePinnedRequest(
           Connection: "close",
         },
         // Pin socket connection strictly to the SSRF-validated IP to prevent DNS rebinding
-        lookup: (_host, _opts, cb) => {
-          cb(null, resolved.address, resolved.family);
+        lookup: (_host, opts, cb) => {
+          if (opts && opts.all) {
+            cb(
+              null,
+              [{ address: resolved.address, family: resolved.family }] as unknown as string,
+              resolved.family
+            );
+          } else {
+            cb(null, resolved.address, resolved.family);
+          }
         },
         timeout: timeoutMs,
       },
